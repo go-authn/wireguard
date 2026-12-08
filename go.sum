@@ -1,4 +1,6 @@
-github.com/go-authn/harden v0.1.0 h1:8ocSIjHGzMhSaWh2g2QCZroo9eC7i+1gyWmBgaDvCpw=
-github.com/go-authn/harden v0.1.0/go.mod h1:whEYokEtB2OBsHeKVjZv9Za73BqiQSvpFhgO4QIn7XQ=
-github.com/go-authn/oidc v0.4.3 h1:H2L1YtpwGQCMoc65vhH5wLPM+09Wygh/32hjtYI052k=
-github.com/go-authn/oidc v0.4.3/go.mod h1:H/Hodeu9kh/Xz3y51XfYu6MZdMJaNfXClyVH0GTUebE=
+github.com/go-authn/harden v0.4.2 h1:ZXO4xmfR0G0YnCYjCs4rWP6WNB9/mgfkNGtKU4yO5Z0=
+github.com/go-authn/harden v0.4.2/go.mod h1:sceLxhnMHtExHEp9bU8XHKCw2fp+WFjh6Ri6Yxu2aVA=
+github.com/go-authn/oidc v0.13.1 h1:nl8kUXQG7E9r50AdwLAeSUE+W+8JDhUtbk/K1k/sX5Q=
+github.com/go-authn/oidc v0.13.1/go.mod h1:HESAkKcPm8AQIr5J0fUDjwm8ELHDhvm/ECMy3aaQdBc=
+golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
+golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
